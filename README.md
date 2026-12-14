@@ -8,7 +8,7 @@
 
 <table>
   <tr>
-    <td width="400" align="center" valign="top">
+    <td width="700" align="center" valign="top">
       <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDJmdnBrcXV3ZzQ4NG12NjducnhkM2JndTk1OW95bHd5cjY3azVraCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/caw1Hf31C3fhnuRety/giphy.gif" width="380" alt="Lighter GIF" />
     </td>
     <td valign="top">
