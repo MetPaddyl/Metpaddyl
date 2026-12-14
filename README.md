@@ -14,11 +14,14 @@
     <td valign="top">
       <h2>Lighter Lorenz</h2>
       <p>
-         <b>Name:</b> Lighter<br>
-         <b>Faction:</b> Sons of Calydon<br>
-         <b>Attribute:</b> Fire<br>
-         <b>Specialty:</b> Stun<br>
-         <b>Role:</b> Quick Swap Stunner
+         <span style="font-family: 'Times', serif;">
+  <b>Name:</b> Lighter<br>
+  <b>Height:</b> 6'1"<br>
+  <b>Faction:</b> Sons of Calydon<br>
+  <b>Attribute:</b> Fire<br>
+  <b>Specialty:</b> Stun<br>
+  <b>Role:</b> Quick Swap Stunner
+</span>
       </p>
       <hr>
       <i>"The Champion of the Outer Ring."</i>
