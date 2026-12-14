@@ -1,5 +1,5 @@
 <p align="left">
-  <img src="https://i0.wp.com/www.lapakgaming.com/blog/id-id/wp-content/uploads/2024/11/Lighter-ZZZ-1.webp?fit=1600%2C900&ssl=1" width="680" alt="Foto Profil" />
+  <img src="https://i0.wp.com/www.lapakgaming.com/blog/id-id/wp-content/uploads/2024/11/Lighter-ZZZ-1.webp?fit=1600%2C900&ssl=1" width="780" alt="Foto Profil" />
 </p>
  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=300&pause=1000&color=F7F7F7&background=FFFFFF00&width=435&lines=%22The+champion+never+falls.%22" alt="Typing SVG" /></a>
 <p align="right">
@@ -8,8 +8,8 @@
 
 <table>
   <tr>
-    <td width="700" align="center" valign="top">
-      <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDJmdnBrcXV3ZzQ4NG12NjducnhkM2JndTk1OW95bHd5cjY3azVraCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/caw1Hf31C3fhnuRety/giphy.gif" width="380" alt="Lighter GIF" />
+    <td width="500" align="center" valign="top">
+      <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDJmdnBrcXV3ZzQ4NG12NjducnhkM2JndTk1OW95bHd5cjY3azVraCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/caw1Hf31C3fhnuRety/giphy.gif" width="480" alt="Lighter GIF" />
     </td>
     <td valign="top">
       <h2>Lighter Lorenz</h2>
