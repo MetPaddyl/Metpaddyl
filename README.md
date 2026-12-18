@@ -1,3 +1,30 @@
+<h1 align="center">
+  about ██████████
+  </h1>
+  
+<div align="left">
+  <a href="#contents">
+    <img src="https://img.shields.io/badge/SEARCH-Explore-blue?style=for-the-badge&logo=github" />
+  </a>
+</div>
+
+<br>
+
+<h3 align="right">
+  hello.. you might have been seen me in<br>
+  some place, didn't you? 
+</h3>
+
+<h3 align="center">
+  you can approach me and interact<br>
+if you're up with it. </h3>
+
+<h3>
+  <i>but, hold on. i'm not letting anyone<br>
+  under 16 to interact with me. im afraid<br>
+  there'll be something unusual</i>
+</h3>
+
 <p align="left">
   <img src="https://i0.wp.com/www.lapakgaming.com/blog/id-id/wp-content/uploads/2024/11/Lighter-ZZZ-1.webp?fit=1600%2C900&ssl=1" width="780" alt="Foto Profil" />
 </p>
@@ -12,12 +39,12 @@
       <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDJmdnBrcXV3ZzQ4NG12NjducnhkM2JndTk1OW95bHd5cjY3azVraCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/caw1Hf31C3fhnuRety/giphy.gif" width="480" alt="Lighter GIF" />
     </td>
     <td valign="top">
-      <h2>Lighter Lorenz</h2>
+      <h2>about me (lighter is just placeholder)</h2>
       <p>
          <span style="font-family: 'Times', serif;">
-  <b>Name:</b> Lighter<br>
-  <b>Height:</b> 6'1"<br>
-  <b>Faction:</b> Sons of Calydon<br>
+  <b>Name:</b> Faddyl<br>
+  <b>Nickname:</b> however u like to call me<br>
+  <b>Faction:</b> Engineering Student<br>
   <b>Attribute:</b> Fire<br>
   <b>Specialty:</b> Stun<br>
   <b>Role:</b> Quick Swap Stunner
@@ -38,3 +65,12 @@
     </td>
   </tr>
 </table>
+
+<br><br>
+
+<h3 align="center">thanks for stopping by</h3>
+<p align="center">yay</p>
+
+<p align="center">
+<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExeGhqYWo3bnVwYWdub2MzN282amYxZzF2dmFrMzk4eTdpcHZja3pqMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/0G9PoXYA8egijRIYTd/giphy.gif" width="500">
+</p>
